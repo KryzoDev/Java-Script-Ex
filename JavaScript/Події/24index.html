@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 1 task -->
+    <!-- <form>
+  <p>Choose a color:</p>
+  <label>
+    <input type="radio" name="color" value="red" checked />
+    Red
+  </label>
+  <label>
+    <input type="radio" name="color" value="white" />
+    White
+  </label>
+  <label>
+    <input type="radio" name="color" value="green" />
+    Green
+  </label>
+</form>
+
+<script>
+  const radios = document.querySelectorAll('input[name="color"]');
+
+  radios.forEach((radio) => {
+    radio.addEventListener('change', (e) => {
+      document.body.style.backgroundColor = e.target.value;
+    });
+  });
+
+  
+  document.body.style.backgroundColor = 'red';
+</script> -->
+
+<!-- 2 task -->
+<!-- 
+<input type="text" placeholder="Ваше ім'я?" id="name-input" />
+<h1>Привіт, <span id="name-output">незнайомець</span>!</h1>
+
+<br /><br />
+
+<input
+  type="text"
+  id="validation-input"
+  data-length="6"
+  placeholder="Введи 6 символів"
+/>
+
+<style>
+  #validation-input {
+    border: 3px solid #bdbdbd;
+  }
+
+  #validation-input.valid {
+    border-color: #4caf50;
+  }
+
+  #validation-input.invalid {
+    border-color: #f44336;
+  }
+</style>
+
+<script>
+  // Підстановка імені
+  const nameInput = document.querySelector('#name-input');
+  const nameOutput = document.querySelector('#name-output');
+
+  nameInput.addEventListener('input', (e) => {
+    nameOutput.textContent =
+      e.target.value.trim() === '' ? 'незнайомець' : e.target.value;
+  });
+
+  // Валідація
+  const validationInput = document.querySelector('#validation-input');
+
+  validationInput.addEventListener('blur', () => {
+    const requiredLength = Number(validationInput.dataset.length);
+    const currentLength = validationInput.value.length;
+
+    validationInput.classList.remove('valid', 'invalid');
+
+    if (currentLength === requiredLength) {
+      validationInput.classList.add('valid');
+    } else {
+      validationInput.classList.add('invalid');
+    }
+  });
+</script> -->
+
+<!-- 3 task -->
+<!-- <input id="font-size-control" type="range" min="10" max="80" value="16" />
+<br />
+<span id="text">Абракадабра!</span>
+
+<script>
+  const fontSizeControl = document.querySelector('#font-size-control');
+  const text = document.querySelector('#text');
+
+  fontSizeControl.addEventListener('input', (e) => {
+    text.style.fontSize = `${e.target.value}px;`
+  });
+</script> -->
+    
+</body>
+</html>
